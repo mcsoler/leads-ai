@@ -1,0 +1,31 @@
+.env
+*.swp
+*.swo
+*~
+.DS_Store
+__pycache__/
+venv/
+env/
+*.pyc
+
+# Archivos de modelos (AGREGAR ESTOS)
+*.safetensors
+*.bin
+*.h5
+*.pth
+*.pt
+*.keras
+*.joblib
+*.pkl
+
+# Carpetas de modelos (MEJORADO)
+#backend/ml_service/models/urgency_classifier/
+#backend/ml_service/models/response_generator/
+
+# Checkpoints (ASÍ ESTÁ BIEN)
+backend/ml_service/models/urgency_classifier/checkpoint-*/
+backend/ml_service/models/response_generator/checkpoint-*/
+
+# Alternativa para checkpoints en cualquier lugar
+# **/checkpoint-*/
+

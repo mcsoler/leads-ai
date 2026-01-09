@@ -1,0 +1,126 @@
+[
+  {
+    "lead_message": "Hola, necesito vender mi casa urgentemente por motivos de traslado. Tengo que irme en 2 semanas. ¿Pueden ayudarme?",
+    "lead_info": {
+      "name": "Carlos",
+      "urgency": "URGENT",
+      "budget": 250000,
+      "intent": "venta"
+    },
+    "response": "Hola Carlos, entendemos la urgencia de tu situación. Podemos ayudarte a vender tu casa rápidamente. Nuestro equipo especializado en ventas urgentes puede realizar una valoración hoy mismo y tener compradores potenciales contactándote en 48 horas. ¿Te parece bien si te llamamos en las próximas 2 horas para coordinar?"
+  },
+  {
+    "lead_message": "Estoy buscando un piso en Madrid centro. Presupuesto 300.000€",
+    "lead_info": {
+      "name": "Laura",
+      "urgency": "HIGH",
+      "budget": 300000,
+      "location": "Madrid centro"
+    },
+    "response": "Hola Laura, gracias por contactarnos. Tenemos varias opciones de pisos en el centro de Madrid que se ajustan a tu presupuesto de 300.000€. Te enviaré por email un listado con las mejores opciones disponibles con fotos y características. ¿Cuántas habitaciones necesitas y cuándo podrías hacer una visita?"
+  },
+  {
+    "lead_message": "Me interesa la propiedad que vi en su portal. Tengo aprobada la hipoteca",
+    "lead_info": {
+      "name": "Miguel",
+      "urgency": "HIGH",
+      "financial_ready": true
+    },
+    "response": "Hola Miguel, excelente noticia que ya tengas la hipoteca aprobada. Eso facilita mucho el proceso. ¿Podrías indicarme qué propiedad específica te interesa para verificar disponibilidad y coordinar una visita lo antes posible? Estoy disponible para atenderte personalmente."
+  },
+  {
+    "lead_message": "Estoy buscando información sobre propiedades en venta en Barcelona",
+    "lead_info": {
+      "name": "Ana",
+      "urgency": "MEDIUM",
+      "location": "Barcelona"
+    },
+    "response": "Hola Ana, será un placer ayudarte a encontrar la propiedad ideal en Barcelona. Tenemos un amplio catálogo en diferentes zonas de la ciudad. Para poder ofrecerte las mejores opciones, ¿podrías indicarme tu presupuesto aproximado, número de habitaciones que buscas y si prefieres alguna zona en particular?"
+  },
+  {
+    "lead_message": "Solo quería consultar cuánto cuestan aproximadamente las casas en esa zona",
+    "lead_info": {
+      "name": "Pedro",
+      "urgency": "LOW"
+    },
+    "response": "Hola Pedro, gracias por tu interés. Los precios de las casas varían dependiendo de la ubicación exacta, tamaño y características. En términos generales, en esa zona los precios oscilan entre X y Y euros. Si me indicas tus preferencias específicas, puedo enviarte información más detallada y actualizada del mercado."
+  },
+  {
+    "lead_message": "Necesito vender mi propiedad ya por deudas",
+    "lead_info": {
+      "name": "Roberto",
+      "urgency": "URGENT",
+      "intent": "venta urgente"
+    },
+    "response": "Hola Roberto, entiendo tu situación y queremos ayudarte. Contamos con compradores activos buscando propiedades ahora mismo. Podemos hacer una valoración express y conectarte con interesados en 24-48 horas. También podemos asesorarte sobre opciones de venta rápida. ¿Puedo llamarte hoy para ver los detalles?"
+  },
+  {
+    "lead_message": "Me caso en 3 meses y necesitamos encontrar piso. Presupuesto 220.000€",
+    "lead_info": {
+      "name": "Sara",
+      "urgency": "HIGH",
+      "budget": 220000,
+      "motivation": "personal"
+    },
+    "response": "Hola Sara, ¡felicidades por tu próxima boda! Entiendo que necesitan encontrar su hogar pronto. Con un presupuesto de 220.000€ tenemos excelentes opciones disponibles. Te prepararé una selección de pisos que se ajusten a lo que buscan. ¿Prefieres zona céntrica o más residencial? ¿Cuántas habitaciones necesitan?"
+  },
+  {
+    "lead_message": "Quiero información sobre el proceso de compra. Es mi primera vez",
+    "lead_info": {
+      "name": "Julia",
+      "urgency": "LOW",
+      "first_time_buyer": true
+    },
+    "response": "Hola Julia, es genial que estés dando tus primeros pasos hacia tu primera vivienda. El proceso puede parecer complejo pero te acompañaremos en cada paso. Te enviaré una guía completa sobre el proceso de compra, documentación necesaria, financiación y todos los detalles. ¿Te gustaría agendar una llamada para resolver dudas específicas?"
+  },
+  {
+    "lead_message": "Mi familia crece y necesito una casa con jardín urgentemente. Tengo todo el dinero disponible, presupuesto 400k",
+    "lead_info": {
+      "name": "David",
+      "urgency": "URGENT",
+      "budget": 400000,
+      "property_type": "casa",
+      "financial_ready": true
+    },
+    "response": "Hola David, ¡felicidades por el crecimiento de tu familia! Entiendo que necesitas una casa con jardín con urgencia. Con tu presupuesto de 400.000€ tenemos varias opciones excelentes disponibles ahora mismo. Como tienes el dinero listo, podemos acelerar todo el proceso. ¿Cuándo podrías venir a ver algunas opciones esta semana? Te prepararé una selección de las mejores casas con jardín."
+  },
+  {
+    "lead_message": "Estoy interesado en comprar un local comercial. Tengo financiación aprobada y quiero cerrar antes de fin de mes",
+    "lead_info": {
+      "name": "Antonio",
+      "urgency": "HIGH",
+      "budget": 175000,
+      "property_type": "local comercial",
+      "financial_ready": true
+    },
+    "response": "Hola Antonio, perfecto que ya tengas la financiación aprobada para tu local comercial. Con un presupuesto de 150-200k tenemos varios locales disponibles en zonas comerciales con buen tráfico. Dado tu timeline de fin de mes, te propongo que veamos las opciones más adecuadas esta misma semana. ¿Qué tipo de negocio tienes en mente y qué zona prefieres?"
+  },
+  {
+    "lead_message": "Me gustaría saber qué tipos de propiedades manejan y los precios promedio",
+    "lead_info": {
+      "name": "Carmen",
+      "urgency": "LOW"
+    },
+    "response": "Hola Carmen, gracias por tu interés. Manejamos todo tipo de propiedades: pisos, casas, apartamentos, locales comerciales y terrenos. Los precios varían según ubicación, tamaño y características, desde 80.000€ hasta propiedades de lujo de más de 1 millón. Te invito a visitar nuestro portal web donde puedes filtrar por tipo, ubicación y presupuesto. Si me indicas qué estás buscando específicamente, puedo enviarte información personalizada."
+  },
+  {
+    "lead_message": "Estoy jubilándome el próximo año y quiero mudarme a la costa. Busco apartamento de 2 habitaciones, presupuesto 180-220k",
+    "lead_info": {
+      "name": "Francisco",
+      "urgency": "MEDIUM",
+      "budget": 200000,
+      "location": "costa"
+    },
+    "response": "Hola Francisco, ¡qué emocionante etapa de tu vida! Mudarse a la costa para disfrutar la jubilación es un sueño para muchos. Con un presupuesto de 180-220k tenemos excelentes apartamentos de 2 habitaciones en varias zonas costeras. Te prepararé un catálogo con opciones en diferentes localidades para que puedas comparar precios, servicios y ambiente. ¿Prefieres playa mediterránea, atlántica o alguna zona específica?"
+  },
+  {
+    "lead_message": "URGENTE! Mi propietario me echa en 15 días. Necesito encontrar piso para comprar ya. Tengo ahorros de 120k",
+    "lead_info": {
+      "name": "Elena",
+      "urgency": "URGENT",
+      "budget": 120000,
+      "financial_ready": true
+    },
+    "response": "Hola Elena, entiendo tu situación urgente y queremos ayudarte inmediatamente. Con 120k de ahorros y acceso a hipoteca, tenemos pisos disponibles para entrega inmediata. Voy a seleccionar las opciones que se puedan cerrar más rápido. ¿Puedes venir hoy o mañana para ver algunas opciones? También te pondré en contacto con nuestro asesor de financiación express. Te llamaré en 30 minutos para coordinar. ¡No te preocupes, encontraremos solución!"
+  }
+]

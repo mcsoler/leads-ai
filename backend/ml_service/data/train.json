@@ -1,0 +1,213 @@
+[
+  {
+    "text": "Hola, necesito vender mi casa urgentemente por motivos de traslado. Tengo que irme en 2 semanas. ¿Pueden ayudarme? Presupuesto 250,000 euros",
+    "label": "URGENT",
+    "metadata": {
+      "budget": 250000,
+      "property_type": "casa",
+      "intent": "venta"
+    }
+  },
+  {
+    "text": "Buenas tardes, estoy buscando un piso en la zona centro de Madrid. Mi presupuesto es de 300.000€ y me gustaría verlo esta semana. Es urgente porque termina mi contrato de alquiler el mes que viene.",
+    "label": "URGENT",
+    "metadata": {
+      "budget": 300000,
+      "property_type": "piso",
+      "location": "Madrid centro"
+    }
+  },
+  {
+    "text": "Hola! Estoy muy interesado en comprar un apartamento cerca de la playa. Tengo el dinero listo y puedo cerrar trato rápido. Presupuesto 180k",
+    "label": "HIGH",
+    "metadata": {
+      "budget": 180000,
+      "property_type": "apartamento",
+      "location": "cerca playa"
+    }
+  },
+  {
+    "text": "Me interesa la propiedad que vi en su portal. Tengo aprobada la hipoteca y busco cerrar en este mes. ¿Podemos agendar una visita?",
+    "label": "HIGH",
+    "metadata": {
+      "financial_ready": true
+    }
+  },
+  {
+    "text": "Buenos días, estoy buscando información sobre propiedades en venta en Barcelona. Mi presupuesto es alrededor de 200.000 euros",
+    "label": "MEDIUM",
+    "metadata": {
+      "budget": 200000,
+      "location": "Barcelona"
+    }
+  },
+  {
+    "text": "Hola, me gustaría saber más sobre los pisos de 2 habitaciones que tienen disponibles. No tengo prisa pero quiero ir viendo opciones",
+    "label": "MEDIUM",
+    "metadata": {
+      "property_type": "piso",
+      "bedrooms": 2
+    }
+  },
+  {
+    "text": "Solo quería consultar cuánto cuestan aproximadamente las casas en esa zona",
+    "label": "LOW",
+    "metadata": {
+      "intent": "consulta general"
+    }
+  },
+  {
+    "text": "Hola, solo estoy mirando opciones por curiosidad. Tal vez en un futuro compre algo",
+    "label": "LOW",
+    "metadata": {
+      "intent": "exploración"
+    }
+  },
+  {
+    "text": "Necesito vender mi propiedad ya! Tengo deudas y necesito el dinero cuanto antes. ¿Me pueden ayudar?",
+    "label": "URGENT",
+    "metadata": {
+      "intent": "venta urgente",
+      "motivation": "financiera"
+    }
+  },
+  {
+    "text": "Estoy buscando invertir en propiedades. Tengo capital disponible de 500k y quiero comprar en los próximos 15 días",
+    "label": "URGENT",
+    "metadata": {
+      "budget": 500000,
+      "intent": "inversión"
+    }
+  },
+  {
+    "text": "Me caso en 3 meses y necesitamos encontrar piso urgente. Presupuesto 220.000€. ¿Tienen algo disponible?",
+    "label": "HIGH",
+    "metadata": {
+      "budget": 220000,
+      "motivation": "personal",
+      "timeline": "3 meses"
+    }
+  },
+  {
+    "text": "Hola, quiero información sobre el proceso de compra de una vivienda. Es mi primera vez",
+    "label": "LOW",
+    "metadata": {
+      "first_time_buyer": true
+    }
+  },
+  {
+    "text": "Vi su anuncio de la casa en Calle Mayor. Me interesa mucho, tengo la financiación lista y puedo visitar hoy mismo",
+    "label": "URGENT",
+    "metadata": {
+      "specific_property": true,
+      "financial_ready": true
+    }
+  },
+  {
+    "text": "Estoy pensando en mudarme el próximo año. ¿Qué zonas recomiendan para familias?",
+    "label": "LOW",
+    "metadata": {
+      "timeline": "largo plazo"
+    }
+  },
+  {
+    "text": "Quiero vender mi piso y comprar una casa más grande. Tengo 2 hijos y necesitamos más espacio. Presupuesto 350k",
+    "label": "HIGH",
+    "metadata": {
+      "budget": 350000,
+      "intent": "permuta",
+      "motivation": "familiar"
+    }
+  },
+  {
+    "text": "Buenos días, me mudó por trabajo a Valencia y necesito encontrar apartamento en máximo 1 mes. Presupuesto 150-180k",
+    "label": "HIGH",
+    "metadata": {
+      "budget": 165000,
+      "location": "Valencia",
+      "timeline": "1 mes"
+    }
+  },
+  {
+    "text": "Solo estoy explorando el mercado inmobiliario, no sé si compraré pronto",
+    "label": "LOW",
+    "metadata": {
+      "intent": "exploración"
+    }
+  },
+  {
+    "text": "Hola, ¿hacen valoraciones gratuitas de propiedades?",
+    "label": "MEDIUM",
+    "metadata": {
+      "intent": "valoración"
+    }
+  },
+  {
+    "text": "Tengo una oferta de trabajo que empieza en 2 semanas en Madrid. NECESITO piso YA! Presupuesto hasta 280k",
+    "label": "URGENT",
+    "metadata": {
+      "budget": 280000,
+      "location": "Madrid",
+      "timeline": "2 semanas"
+    }
+  },
+  {
+    "text": "Me interesa invertir en propiedades para alquilar. Busco buenas oportunidades, no tengo prisa",
+    "label": "MEDIUM",
+    "metadata": {
+      "intent": "inversión",
+      "timeline": "flexible"
+    }
+  },
+  {
+    "text": "Mi familia crece y necesito una casa con jardín urgentemente. Tengo todo el dinero disponible, presupuesto 400k. ¿Pueden mostrarme opciones esta semana?",
+    "label": "URGENT",
+    "metadata": {
+      "budget": 400000,
+      "property_type": "casa",
+      "motivation": "familiar",
+      "timeline": "esta semana",
+      "financial_ready": true
+    }
+  },
+  {
+    "text": "Hola, estoy interesado en comprar un local comercial. Tengo financiación aprobada y quiero cerrar antes de fin de mes. Presupuesto 150-200k",
+    "label": "HIGH",
+    "metadata": {
+      "budget": 175000,
+      "property_type": "local comercial",
+      "financial_ready": true,
+      "timeline": "fin de mes"
+    }
+  },
+  {
+    "text": "Buenas, me gustaría saber qué tipos de propiedades manejan y los precios promedio. Estoy empezando a investigar",
+    "label": "LOW",
+    "metadata": {
+      "intent": "consulta general",
+      "stage": "investigación"
+    }
+  },
+  {
+    "text": "Estoy jubilándome el próximo año y quiero mudarme a la costa. Busco apartamento de 2 habitaciones, presupuesto 180-220k",
+    "label": "MEDIUM",
+    "metadata": {
+      "budget": 200000,
+      "property_type": "apartamento",
+      "location": "costa",
+      "bedrooms": 2,
+      "timeline": "próximo año"
+    }
+  },
+  {
+    "text": "URGENTE! Mi propietario me echa en 15 días. Necesito encontrar piso para comprar ya. Tengo ahorros de 120k y puedo conseguir hipoteca rápido",
+    "label": "URGENT",
+    "metadata": {
+      "budget": 120000,
+      "property_type": "piso",
+      "motivation": "desahucio",
+      "timeline": "15 días",
+      "financial_ready": true
+    }
+  }
+]
